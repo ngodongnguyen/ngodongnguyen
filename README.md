@@ -24,23 +24,27 @@
 
 - 🎯 **Current Focus:** Artificial Intelligence, Computer Vision, LLMs, RAG, and Deep Learning.
 - 🔬 **Research Interests:** Medical Image Segmentation, Vision Mamba, State Space Models, and efficient deep learning architectures.
-- 📄 **Research Achievement:** One research paper accepted for publication in **The Visual Computer (Springer)**.
+- 📄 **Research Achievement:** One research paper published in **The Visual Computer (Q2, Springer Nature, 2026)**.
 - 📚 **Long-term Goal:** Pursue a **Master's degree in Computer Science**, specializing in Artificial Intelligence.
 
 ---
 
+
 ## 🏆 Research & Publications
 
-### 📄 BEM-UNet: A Boundary-Enhanced State Space U-Net
+### 📄 BEM-UNet: a boundary-enhanced state space UNet for medical image segmentation
 
-![Publication](https://img.shields.io/badge/The_Visual_Computer-Accepted-FF3399?style=for-the-badge)
+[![Publication](https://img.shields.io/badge/The_Visual_Computer-Published-FF3399?style=for-the-badge)](https://doi.org/10.1007/s00371-026-04849-5)
 
-**Journal:** The Visual Computer (Springer, IF 3.4)  
-**Status:** Accepted for Publication
+**Journal:** The Visual Computer (Springer Nature, 2026)  
+**Volume:** 42, Article 635  
+**Published:** November 30, 2026
 
 **Authors:** Dong-Nguyen Ngo, Vinh Truong Hoang, Viet-Tuan Le
 
-🔗 **[GitHub Repository](https://github.com/ngodongnguyen/BEM-UNet)**
+**DOI:** [10.1007/s00371-026-04849-5](https://doi.org/10.1007/s00371-026-04849-5)
+
+🔗 **[Published Paper](https://doi.org/10.1007/s00371-026-04849-5)** | **[GitHub Repository](https://github.com/ngodongnguyen/BEM-UNet)**
 
 **Research Highlights:**
 - Proposed a novel medical image segmentation architecture integrating **Vision Mamba and U-Net**.
@@ -80,16 +84,14 @@
 
 ## 🌟 Featured Projects
 
-### 🧬 [BEM-UNet: Boundary-Enhanced State Space U-Net](https://github.com/ngodongnguyen/BEM-UNet)
-
+### 🧬 [BEM-UNet: a boundary-enhanced state space UNet for medical image segmentation](https://github.com/ngodongnguyen/BEM-UNet)
 **Tech:** PyTorch, Vision Mamba, CUDA, Deep Learning  
 **Focus:** Medical Image Segmentation & AI Research
 
 - Developed a state-space-based segmentation architecture for medical images.
 - Enhanced boundary representation and feature extraction.
 - Evaluated performance on Synapse and ISIC2018 datasets.
-- Research accepted for publication in **The Visual Computer (Springer)**.
-
+- Published in **The Visual Computer (Q2, Springer Nature, 2026)**.
 ### 🏠 [Real Estate Price Prediction (Big Data)](https://github.com/ngodongnguyen/SIC_BigData_Real-Estate-Price-Prediction)
 
 **Tech:** Python, Apache Spark, Machine Learning  
